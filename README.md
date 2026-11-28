@@ -1,3 +1,5 @@
+> **Moved:** this course now lives in [uw-platteville-ee-coursework](https://github.com/Hazem-AF-Younis/uw-platteville-ee-coursework/tree/main/digital/ee4720-computer-architecture), with my other UW–Platteville coursework. This repository is archived.
+
 # Computer architecture labs (EE 4720, UW–Platteville, Spring 2019)
 
 Labs and homework from EE 4720 Microcomputer Architecture at the University of Wisconsin–Platteville, taught by Dr. Hynek Boril. The labs were team projects with Joshua Afolabi, Daniel Gnadt and Jason Witt; the homework is my own.
